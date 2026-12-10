@@ -1,0 +1,27 @@
+@use '../base/variables' as v;
+@use '../base/mixins' as m;
+
+.header{
+    background-color:  v.$secundario;
+    
+
+    &__grid{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 20rem;
+    }
+
+    &__hamburguesa{
+        color: v.$blanco;
+        width: 3.8rem;
+
+    }
+
+    &__logo{
+        color: v.$blanco;
+        font-weight: 400;
+        font-size: 3.8rem;
+        line-height: 0;
+    }
+}
